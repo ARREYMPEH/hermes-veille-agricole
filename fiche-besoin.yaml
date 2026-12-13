@@ -1,0 +1,81 @@
+projet: "Veille technologique IABD — Chaîne complète"
+specialite: "IABD"
+sujet: "IA appliquée à l'agriculture, l'agro-industrie et l'environnement"
+
+destinataire:
+  principal: "Responsable technique / Chef de projet agri-tech ou coopérative agricole"
+  beneficiaire_final: "Agriculteur / exploitant agricole (via les décisions techniques et recommandations de terrain)"
+
+decision_visee: >
+  Décider quelles approches, modèles, jeux de données ou outils IA/data tester en pilote,
+  surveiller ou écarter selon leur utilité concrète pour l'agriculteur (diagnostic des cultures,
+  prévision météo/rendements, gestion de l'eau/sols) et leur viabilité terrain
+  (modèles légers, faible coût, connectivité limitée ou intermittente).
+
+perimetre:
+  - "Diagnostic des maladies, ravageurs et carences des cultures par vision par ordinateur (mobile, drone, caméra)"
+  - "Prévision des rendements, séries temporelles météo/climat et télédétection / indices de végétation"
+  - "Optimisation et légèreté des modèles (quantification, architectures compactes, exécution locale/edge)"
+  - "Données environnementales, sols, irrigation et gestion des ressources agricoles"
+
+# --- Ajouts : scénario terrain (A VALIDER avec le groupe) ---
+cultures_et_sols: [maïs, manioc, tomate]
+problemes_suivis:
+  mais: ["chenille légionnaire d'automne (fall armyworm)"]
+  manioc: ["mosaïque du manioc (cassava mosaic disease)"]
+  tomate: ["mildiou (late blight)", "Tuta absoluta"]
+contexte_terrain: >
+  Coopérative fictive de petits producteurs en zone tropicale humide d'Afrique
+  centrale : connexion mobile limitée, téléphones d'entrée de gamme, budget
+  réduit, alternance de saisons des pluies et de sécheresse.
+
+mots_cles: [plant disease detection, crop pest, precision agriculture, smart irrigation, lightweight model, edge AI, TinyML, remote sensing, crop yield, drought, fall armyworm, cassava mosaic disease, tomato late blight, Tuta absoluta, smallholder farmers, low-resource]
+
+exclusions:
+  - "Annonces marketing ou promesses 'smart farming' sans détails techniques, données ou évaluation"
+  - "Conseils agronomiques ou vétérinaires grand public non étayés ou non vérifiés"
+  - "Automatisation matérielle/robotique lourde sans composante data/IA centrale"
+  - "Actualités grand public hors agriculture/environnement ou hors IABD"
+  - "Solutions exigeant une connexion permanente ou du matériel coûteux"
+  - "Contenus personnels ou données internes de la coopérative"
+
+sources:
+  # Liste détaillée et justifiée : voir sources.md (responsable : Samira)
+  - "arXiv cs.CV et cs.LG (flux RSS, quotidien)"
+  - "Hugging Face Hub (API, modèles et jeux de données agricoles)"
+  - "Flux RSS des releases de bibliothèques de vision légère (PyPI / GitHub)"
+  - "Sources météo et satellite institutionnelles (à lister dans sources.md)"
+
+classement_ia:
+  urgent: "alerte de maladie ou de ravageur, ou outil directement utilisable sur nos cultures cette semaine"
+  a_lire: "nouveauté utile à connaître, sans action immédiate"
+  hors_sujet: "sans rapport avec le périmètre ci-dessus"
+
+frequence:
+  collecte: "quotidienne"
+  qualification_registre: "tous les 1 à 2 jours"
+  brief: "hebdomadaire (chaque lundi, après validation humaine)"
+  radar_notion: "après chaque brief validé"
+  alerte: "immédiate pour les éléments classés urgent"
+
+livrables:
+  - "Brief hebdomadaire court et sourcé ligne par ligne (publié dans Notion après validation dans valides/)"
+  - "Fiches de suivi liées dans le coffre Obsidian"
+  - "Page Radar Notion mise à jour (adopter, essayer, évaluer, attendre)"
+  - "Registre Google Sheets qualifié (score /10, décision retenu/écarté, commentaire)"
+  - "Alerte Telegram ou Discord pour les urgents"
+
+ton: "adapté à un agriculteur : phrases courtes, pas de jargon, action concrète, mention « à vérifier » si incertain"
+seuil_diffusion: "score >= 6/10 ; en dessous, recouper ou écarter"
+
+securite:
+  - "aucun secret dans le dépôt (voir .env.example et .gitignore)"
+  - "offre gratuite de modèle cloud : contenus publics uniquement"
+  - "notes privées du coffre Obsidian jamais envoyées au cloud"
+  - "agent Hermes limité à la lecture et à l'écriture de fichiers"
+
+equipe:
+  cheffe_de_groupe: "Austriane"
+  membres: ["Ngassa", "Ines", "Arrey", "Samira", "Azazel", "Ngono"]
+
+revue: "toutes les 4 semaines (le besoin change)"

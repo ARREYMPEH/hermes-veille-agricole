@@ -1,0 +1,51 @@
+
+[
+  {
+    "source": "Simulation pédagogique",
+    "type": "modele",
+    "titre": "Détection mobile des maladies du manioc",
+    "lien": "https://example.org/test-manioc",
+    "date": "2026-12-12",
+    "resume": "Prototype de reconnaissance des symptômes de maladies du manioc à partir de photos prises sur smartphone.",
+    "categorie_ia": "a_lire",
+    "score": 8,
+    "decision": "retenu",
+    "commentaire": "Solution intéressante pour les petits producteurs."
+  },
+  {
+    "source": "Simulation pédagogique",
+    "type": "technologie",
+    "titre": "Prévision des besoins en irrigation",
+    "lien": "https://example.org/test-irrigation",
+    "date": "2026-12-11",
+    "resume": "Prototype utilisant les données météo pour estimer les besoins en eau des cultures de maïs.",
+    "categorie_ia": "a_lire",
+    "score": 7,
+    "decision": "retenu",
+    "commentaire": "Pertinent pour la gestion de l'eau."
+  },
+  {
+    "source": "Simulation pédagogique",
+    "type": "produit",
+    "titre": "Robot agricole industriel coûteux",
+    "lien": "https://example.org/test-robot",
+    "date": "2026-12-10",
+    "resume": "Robot nécessitant une connexion Internet permanente et un investissement important.",
+    "categorie_ia": "hors_sujet",
+    "score": 3,
+    "decision": "ecarte",
+    "commentaire": "Inadapté aux contraintes du terrain."
+  },
+  {
+    "source": "Simulation pédagogique",
+    "type": "modele",
+    "titre": "Diagnostic expérimental du mildiou",
+    "lien": "https://example.org/test-tomate",
+    "date": "2026-12-12",
+    "resume": "Modèle expérimental de détection du mildiou sur les feuilles de tomate.",
+    "categorie_ia": "a_lire",
+    "score": 5,
+    "decision": "retenu",
+    "commentaire": "Résultats insuffisamment documentés."
+  }
+]

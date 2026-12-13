@@ -1,0 +1,31 @@
+﻿# Confidential files
+.env
+.env.*
+*credentials*
+*secrets*
+*.key
+*.pem
+
+# Security tests
+securite-test/
+
+# Manual backups
+backup-manuel/
+
+# Private notes
+coffre/prive/
+coffre/private/
+
+# Local Hermes configuration
+.hermes/
+
+# Human-validated documents
+valides/
+
+# Temporary files
+*.log
+*.tmp
+__pycache__/
+
+# Obsidian local configuration
+.obsidian/
